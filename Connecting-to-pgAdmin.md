@@ -1,2 +1,6 @@
-# Create a server
-file:///home/phil/Downloads/Screenshot_2019-12-03%20pgAdmin%204.png
+1. Create a server
+2. Edit connection
+    * Host: db
+    * Port: 5432
+    * Maintenance db: postgres
+    * Username: <check db/db.env>
